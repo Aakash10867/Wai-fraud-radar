@@ -1,5 +1,9 @@
 # Fraud Radar (Working with AI project)
 
+**Live dashboard:** https://aakash10867.github.io/Wai-fraud-radar/  
+**Code and data:** https://github.com/Aakash10867/Wai-fraud-radar  
+**Data and calculation file:** `results/fraud_radar_workbook.xlsx`
+
 An automated early-warning screen for accounting manipulation in Indian listed firms. It combines the course's forensic scores (Beneish M-score, Altman Z-score, accruals to assets, Benford's Law) with warnings that a language model (Gemini) extracts from annual reports. The model only extracts; a fixed points rule decides, and every text flag carries a quote verified word for word against the PDF.
 
 ## How it runs

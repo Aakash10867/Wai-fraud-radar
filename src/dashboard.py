@@ -100,7 +100,7 @@ footer{color:var(--mute);font-size:.82rem;margin-top:22px}footer p{margin:6px 0}
 <header><h1>Fraud Radar</h1>
 <p>Forensic triage for lenders and auditors: which companies deserve a closer look, and what to check first.</p>
 <div class="user"><span><b>User</b> forensic analyst in a bank's credit-risk or audit team</span>
-<span><b>Decision</b> which borrowers get a forensic review this quarter</span><span id="gen"></span></div></header>
+<span><b>Decision</b> which borrowers get a forensic review this quarter</span><span id="gen"></span><span><b>Data</b> <a href="https://github.com/Aakash10867/Wai-fraud-radar">code, data and Excel workbook</a></span></div></header>
 <main>
 <div class="grid kpis" id="kpis"></div>
 <div class="card"><h2>Watchlist, lowest integrity score first <small style="color:var(--mute);font-weight:400">(click a company)</small></h2>

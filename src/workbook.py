@@ -46,6 +46,7 @@ def build(path: Path = OUT) -> Path:
     ws.title = "README"
     for i, line in enumerate([
         "Fraud Radar: data and calculation file",
+        "Live dashboard: https://aakash10867.github.io/Wai-fraud-radar/   Code and data: https://github.com/Aakash10867/Wai-fraud-radar",
         "Inputs: statement values as collected (Yahoo Finance) or extracted from annual reports (Gemini, balance-checked). Blank = not available; nothing is guessed.",
         "Ratios: every ratio and the Beneish M-score / Altman Z-score as Excel formulas on the Inputs rows.",
         "Scores: metric risks (0 good, 100 bad) from the Thresholds sheet, six pillar risks, the Integrity Score, coverage and the action band, all as formulas.",
