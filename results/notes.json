@@ -1,10 +1,10 @@
 {
  "ABB India": {
-  "key": "0da1dc7c1c71",
+  "key": "12c1c3f81af6",
   "fy": 2025,
-  "ai_written": false,
-  "headline": "ABB India: Clear (score 90.0)",
-  "summary": "Integrity score 90.0 for FY2025. The weakest areas are earnings quality (risk 27) and cash conversion (risk 17). Score covers 100% of the weighted evidence.",
+  "ai_written": true,
+  "headline": "ABB India holds a 90.0 integrity score in the Clear band with zero red flags reported.",
+  "summary": "ABB India achieved an integrity score of 90.0 in the Clear band with 100 coverage pct and zero red flags. Risk scores for financial distress, leverage and coverage, operating performance, and audit and governance red flags (AI) are all 0, while earnings quality is 27 and cash conversion is 17. Supported by a Z of 9.9 and ICR of 50.0, these signals provide no basis suggesting the need to open a forensic review.",
   "check_first": [
    "Reconcile reported profit to operating cash flow; list the non-cash gains and working-capital build-up behind the accruals"
   ],
@@ -22,11 +22,11 @@
   "red_flags": []
  },
  "CG Power and Industrial Solutions": {
-  "key": "a518054a2bec",
+  "key": "7298f99c1010",
   "fy": 2026,
-  "ai_written": false,
-  "headline": "CG Power and Industrial Solutions: Monitor (score 67.7)",
-  "summary": "Integrity score 67.7 for FY2026. The weakest areas are audit and governance red flags (ai) (risk 68) and earnings quality (risk 56). Score covers 100% of the weighted evidence.",
+  "ai_written": true,
+  "headline": "CG Power placed in Monitor band amid elevated governance risk and regulatory investigation signals",
+  "summary": "CG Power is in the Monitor band with an integrity score of 67.6. Audit and governance risk stands at 68, marked by alleged loan or fund diversion and investigations by the CBI, SFIO, and ED. Earnings quality risk is 56, with CFO_NI at 0.58. Although financial distress and leverage risks are 0 (Z is 8.65; ICR is 50.0), regulatory scrutiny and governance signals provide key inputs for opening a review.",
   "check_first": [
    "Read the auditor's report and notes on the flagged items; confirm what management did about each",
    "Review the Beneish indices (receivables, gross margin, asset quality, sales growth) and identify which one drives the score",
@@ -41,11 +41,11 @@
   ]
  },
  "Gensol Engineering": {
-  "key": "d76dec511331",
+  "key": "e5bd594d8dab",
   "fy": 2024,
-  "ai_written": false,
-  "headline": "Gensol Engineering: Open forensic review (score 38.7)",
-  "summary": "Integrity score 38.7 for FY2024. The weakest areas are cash conversion (risk 100) and earnings quality (risk 84). Score covers 85% of the weighted evidence.",
+  "ai_written": true,
+  "headline": "Gensol Engineering FY2024 integrity score triggers recommendation to open forensic review driven by cash conversion risks.",
+  "summary": "Gensol Engineering sits in the \"Open forensic review\" band with an integrity score of 38.7 across 85 percent coverage. Cash conversion risk reached 100 and earnings quality risk is 84, highlighted by a negative CFO_NI of -1.65. Leverage and coverage risk is 67, reflecting LEV of 6.19 and ICR of 1.74. While financial distress risk is 0, these acute cash and earnings signals support initiating a review.",
   "check_first": [
    "Trace why profit is not turning into cash: receivable ageing, unbilled revenue, inventory build-up, advances paid",
    "Review the Beneish indices (receivables, gross margin, asset quality, sales growth) and identify which one drives the score",
@@ -65,11 +65,11 @@
   "red_flags": []
  },
  "Reliance Infrastructure": {
-  "key": "23d376ca71e1",
+  "key": "2f386af8da7b",
   "fy": 2026,
-  "ai_written": false,
-  "headline": "Reliance Infrastructure: Clear (score 75.6)",
-  "summary": "Integrity score 75.6 for FY2026. The weakest areas are leverage and coverage (risk 55) and operating performance (risk 55). Score covers 85% of the weighted evidence.",
+  "ai_written": true,
+  "headline": "Reliance Infrastructure: Audit Disclaimers and Reporting Red Flags Contrast with Clear Integrity Score",
+  "summary": "Despite an integrity score of 75.7 and Clear band, critical reporting signals stand out. Auditors issued a disclaimer of opinion, cited internal control weaknesses, highlighted going concern doubts regarding lender obligations, and noted a 14-day reporting delay. Leverage and coverage risk and Operating performance risk are both 55. These audit disclaimers and governance signals directly impact financial reliability, providing essential grounds for deciding whether to open a forensic review.",
   "check_first": [
    "Check short-term liquidity: maturities due within a year against cash and receivables that are actually collectable",
    "Compare revenue growth with receivables and cash collection; large swings need a customer-level check",
@@ -104,11 +104,11 @@
   ]
  },
  "Siemens": {
-  "key": "9e4fe6eff659",
+  "key": "161225bd5baa",
   "fy": 2025,
-  "ai_written": false,
-  "headline": "Siemens: Monitor (score 64.5)",
-  "summary": "Integrity score 64.5 for FY2025. The weakest areas are cash conversion (risk 87) and earnings quality (risk 52). Score covers 85% of the weighted evidence.",
+  "ai_written": true,
+  "headline": "Siemens placed in Monitor band driven by elevated cash conversion risk despite zero reported red flags",
+  "summary": "Siemens is in the Monitor band with an integrity score of 64.4. What stands out is elevated cash conversion risk at 87, earnings quality risk at 52, and a CFO_NI measure of 0.18, contrasted with zero red flags and zero leverage risk. For the review decision, these signals highlight cash generation divergence from reported income, providing the key focal point for deciding whether to initiate a forensic review.",
   "check_first": [
    "Trace why profit is not turning into cash: receivable ageing, unbilled revenue, inventory build-up, advances paid",
    "Reconcile reported profit to operating cash flow; list the non-cash gains and working-capital build-up behind the accruals"
@@ -116,11 +116,11 @@
   "red_flags": []
  },
  "Suzlon Energy": {
-  "key": "162014f06ee9",
+  "key": "5a576a30f346",
   "fy": 2026,
-  "ai_written": false,
-  "headline": "Suzlon Energy: Monitor (score 64.7)",
-  "summary": "Integrity score 64.7 for FY2026. The weakest areas are earnings quality (risk 85) and cash conversion (risk 43). Score covers 85% of the weighted evidence.",
+  "ai_written": true,
+  "headline": "Suzlon Energy sits in the Monitor band with elevated earnings quality and cash conversion risk signals.",
+  "summary": "Suzlon Energy holds an integrity score of 64.6 in the Monitor band with no red flags. Earnings quality risk is high at 85 and cash conversion risk is 44, with CFO_NI at 0.38 and TATA at 0.1. Conversely, financial distress, leverage, and operating performance risks are 0. These contrasting signals require assessing whether weak cash conversion merits opening a forensic review.",
   "check_first": [
    "Reconcile reported profit to operating cash flow; list the non-cash gains and working-capital build-up behind the accruals",
    "Trace why profit is not turning into cash: receivable ageing, unbilled revenue, inventory build-up, advances paid"
@@ -128,11 +128,11 @@
   "red_flags": []
  },
  "Thermax": {
-  "key": "644c77f31e0e",
+  "key": "c89178554c78",
   "fy": 2026,
-  "ai_written": true,
-  "headline": "Thermax displays low forensic risk with a Clear band, 86.9 integrity score, and no red flags.",
-  "summary": "Thermax is in the Clear band with an integrity score of 86.9, 100 percent coverage, and no red flags. Key metrics show a Z score of 6.39, an ICR of 8.45, and M of -2.36. Cash conversion risk is the highest pillar at 34, reflecting a CFO_NI of 0.75, while financial distress risk is 0. These stable signals provide minimal basis to initiate a forensic review.",
+  "ai_written": false,
+  "headline": "Thermax: Clear (score 86.7)",
+  "summary": "Integrity score 86.7 for FY2026. The weakest areas are cash conversion (risk 34) and leverage and coverage (risk 17). Score covers 100% of the weighted evidence.",
   "check_first": [
    "Check operating cash flow against revenue over five years and read the cash-flow statement notes"
   ],
